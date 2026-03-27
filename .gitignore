@@ -1,0 +1,5 @@
+*.pkl
+*.xls
+*.csv
+data/
+models/
